@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Home  Rajalakshmi Engineering College ",
+  "Type": "Screen",
+  "Id": "jln8f6t0iEqdRApxyYcXvQ",
+  "Reference": "9Oihg0ZpXkCU8kwMNXOzrA/jln8f6t0iEqdRApxyYcXvQ",
+  "ParentRef": "9Oihg0ZpXkCU8kwMNXOzrA/edZG3FDc1021nFRrMkrV9A",
+  "Created": "2025-08-18T08:10:56.3556903Z",
+  "Updated": "2025-08-18T08:10:56.3556903Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
